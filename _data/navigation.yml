@@ -1,0 +1,20 @@
+- section: about
+  path: /
+  en: About
+  ru: О себе
+- section: research
+  path: /research.html
+  en: Research
+  ru: Исследования
+- section: publications
+  path: /publications.html
+  en: Publications
+  ru: Публикации
+- section: teaching
+  path: /teaching.html
+  en: Teaching
+  ru: Преподавание
+- section: cv
+  path: /cv.html
+  en: Service & CV
+  ru: Экспертиза и CV

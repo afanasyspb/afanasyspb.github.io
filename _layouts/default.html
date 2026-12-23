@@ -1,0 +1,65 @@
+<!doctype html>
+{% assign ui = site.data.languages[page.lang] %}
+{% assign prefix = '' %}
+{% if page.lang == 'ru' %}{% assign prefix = '/ru' %}{% endif %}
+{% assign current = site.data.navigation | where: 'section', page.section | first %}
+{% assign english = current.path | relative_url %}
+{% assign russian = current.path | prepend: '/ru' | relative_url %}
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ ui.name | escape }}</title>
+  <meta name="description" content="{{ page.summary | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ current.path | absolute_url }}">
+  <link rel="alternate" hreflang="ru" href="{{ current.path | prepend: '/ru' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if page.timeline %}<script defer src="{{ '/assets/js/timeline.js' | relative_url }}"></script>{% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">{{ ui.skip }}</a>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="{{ '/' | prepend: prefix | relative_url }}">
+        <span class="monogram" aria-hidden="true">{% if page.lang == 'ru' %}ИА{% else %}IA{% endif %}</span>
+        {{ ui.name }}
+      </a>
+      <nav class="primary" aria-label="{{ ui.nav }}">
+        {% for item in site.data.navigation %}
+        <a href="{{ item.path | prepend: prefix | relative_url }}"{% if item.section == page.section %} aria-current="page"{% endif %}>{{ item[page.lang] | escape }}</a>
+        {% endfor %}
+      </nav>
+      <nav class="languages" aria-label="{{ ui.language }}">
+        <a href="{{ english }}" lang="en" hreflang="en" aria-label="English"{% if page.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+        <span aria-hidden="true">|</span>
+        <a href="{{ russian }}" lang="ru" hreflang="ru" aria-label="Русский"{% if page.lang == 'ru' %} aria-current="page"{% endif %}>RU</a>
+      </nav>
+    </div>
+  </header>
+  <div class="columns">
+    <aside class="profile" aria-label="{{ ui.name }}">
+      <img class="portrait" src="{{ '/avatar.jpg' | relative_url }}" alt="{{ ui.name }}" width="500" height="500">
+      <div class="identity">
+        <p class="name">{{ ui.name }}<small>{{ ui.degree }}</small></p>
+        <p class="role">{{ ui.academic }}<br><strong>{{ ui.university }}</strong></p>
+        <p class="industry">{{ ui.role | escape }}</p>
+      </div>
+      <div class="profiles">
+        <a href="https://scholar.google.com/citations?user=Ogv_bdYAAAAJ">Google Scholar</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=57202156203">Scopus</a>
+        <a href="https://orcid.org/0000-0002-6658-5369">ORCID</a>
+        <a href="https://www.researchgate.net/profile/Ilya-Afanasyev-3">ResearchGate</a>
+        <a href="https://www.linkedin.com/in/ilya-afanasyev-8783291a/">LinkedIn</a>
+        <a href="https://github.com/afanasyspb">GitHub</a>
+        <a href="mailto:ilya.afanasyev@gmail.com">{{ ui.email }}</a>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+      {% if page.timeline %}{% include timeline.html %}{% endif %}
+    </main>
+  </div>
+</body>
+</html>

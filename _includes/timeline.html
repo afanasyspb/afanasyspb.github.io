@@ -1,0 +1,19 @@
+<section class="timeline" aria-labelledby="timeline-title">
+  <h2 id="timeline-title">{{ ui.timeline }}</h2>
+  <figure>
+    <a class="chart-link" id="open-timeline" href="{{ '/timeline.png' | relative_url }}">
+      <img src="{{ '/timeline.png' | relative_url }}" alt="{{ ui.chart }}" width="1890" height="470" loading="lazy">
+      <span>{{ ui.enlarge }} <b aria-hidden="true">⤢</b></span>
+    </a>
+    <figcaption>{{ ui.chart }}. <a href="{{ '/cv.html' | prepend: prefix | relative_url }}#career">{{ ui.chronology }}</a></figcaption>
+  </figure>
+  <dialog id="timeline-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-bar">
+      <h3 id="dialog-title">{{ ui.timeline }}</h3>
+      <form method="dialog"><button type="submit" autofocus>{{ ui.close }} <span aria-hidden="true">×</span></button></form>
+    </div>
+    <div class="chart-scroll" tabindex="0" role="region" aria-label="{{ ui.chart }}">
+      <img src="{{ '/timeline.png' | relative_url }}" alt="{{ ui.chart }}" width="1890" height="470">
+    </div>
+  </dialog>
+</section>
