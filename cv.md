@@ -64,7 +64,7 @@ I review manuscripts for **IEEE Transactions on Pattern Analysis and Machine Int
 ### Conference program committees and reviewing
 
 - **ICAPS 2026** (A*) and **VISAPP 2026** — program committee member. The ICAPS review cycle spans December 2026 to February 2027.
-- **Geometric Distributional Deep Learning workshop at NeurIPS 2026** — reviewer. Additional conference reviews include ICOMP 2026, ICR 2026, EXPLAINS 2026, IFAC, and IEEE CASE.
+- Reviewed submissions for ICOMP 2026, ICR 2026, EXPLAINS 2026, IFAC, and IEEE CASE.
 - **IEEE ICARA 2023**, Abu Dhabi — invited speaker. **TOOLS 50+1**, Innopolis, 2019 — session chair.
 
 ### International and national grant review

@@ -40,10 +40,9 @@ D. Moolchandani, K. Yadav, G. Prathap, I. Afanasyev, A. Kumar, M. Mazzara, and S
 - I. M. Afanasyev. **Integrating projective geometric algebra and spatially conditioned diffusion models for conceptual 3D industrial design** (in Russian). *36th GraphiCon*, 22–25 September 2026.
 - I. M. Afanasyev. **Robust adaptive dual-quaternion geometric observer for integrated navigation systems** (in Russian). *33rd Saint Petersburg International Conference on Integrated Navigation Systems* (MCINNS-2026), 19–21 May 2026, pp. 213–216.
 
-### Workshop acceptance and oral presentations
+### Oral presentations
 {: #workshops}
 
-- I. Afanasyev. **Interpretable Geometric Tokens: Training-Free LiDAR Scene Representations via Conformal Geometric Algebra.** Accepted at the *Geometric Distributional Deep Learning (GDDL) Workshop at NeurIPS 2026*, Paris, December 2026. Non-archival workshop contribution.
 - I. Afanasyev. **Neuro-Symbolic Enhancement of the Geometric Dual Quaternion Observer for 6DoF Pose Estimation in Autonomous Robotic Systems.** Oral presentation, *XI International Conference on Interactive Collaborative Robotics* (ICR 2026), Vladivostok, 17–20 August 2026.
 - I. M. Afanasyev. **Consistency of dual-quaternion geometric observer estimates in monocular visual–inertial systems** (in Russian). Oral presentation, *Mathematical Control Theory and Its Applications* (MTUiP-2026), St. Petersburg, 7 October 2026.
 

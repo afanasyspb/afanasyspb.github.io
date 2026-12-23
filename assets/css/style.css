@@ -69,8 +69,8 @@ a:hover { text-decoration-thickness: 2px; }
 main { min-width: 0; overflow-wrap: break-word; }
 h1, h2, h3 { color: var(--ink); text-wrap: balance; }
 h1, h2 { font-family: var(--serif); }
-h1 { margin: 0 0 1.2rem; font-size: clamp(2.65rem, 5vw, 4.35rem); line-height: 1.04; letter-spacing: -.045em; }
-h2 { margin: 2.6rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: clamp(1.6rem, 3vw, 2.15rem); line-height: 1.18; letter-spacing: -.025em; }
+h1 { margin: 0 0 1.2rem; font-size: 1.95rem; line-height: 1.15; letter-spacing: -.025em; }
+h2 { margin: 2.6rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: 1.45rem; line-height: 1.25; letter-spacing: -.015em; }
 h3 { margin: 1.6rem 0 .4rem; font-size: 1.08rem; line-height: 1.4; }
 main p { margin: .65rem 0 1rem; }
 .lead { font: 1.35rem/1.52 var(--serif); }
@@ -112,6 +112,8 @@ body:has(dialog[open]) { overflow: hidden; }
   html { scroll-padding-top: 7.5rem; }
 }
 @media (max-width: 48rem) {
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.35rem; }
   .bar, .columns { width: min(100% - 2rem, 40rem); }
   .columns { display: block; padding: 1.5rem 0 3.5rem; }
   .profile {

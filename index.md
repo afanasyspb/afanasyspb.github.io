@@ -21,9 +21,6 @@ Nov–Dec
 : As principal investigator, I received a **1,000,000 RUB MVP grant** as a finalist in Gazprombank’s *Fintech.Science* accelerator. The project uses geometric tokens to represent behavior in mobile banking. A follow-up pilot could receive up to 10,000,000 RUB. [Project and funding](research.html#grants)
 
 December
-: The **GDDL workshop at NeurIPS 2026** in Paris accepted my work on interpretable LiDAR scene representations without training. [Workshop contribution](publications.html#workshops)
-
-December
 : I joined the program committee for **ICAPS 2026** (A*). The review cycle runs through February 2027. [Academic service](cv.html#service)
 
 November
