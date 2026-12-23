@@ -18,7 +18,7 @@ At Innopolis University, I teach students to connect models with measurements. U
 
 ### Advanced Robotics
 
-**M.Sc., first year · Spring 2027, scheduled · 30 lecture hours.** The revised syllabus introduces Gaussian Splatting, 3D orientation with Euler angles and quaternions, Lie algebra, and state-space models. I taught earlier editions in spring 2025 and spring 2026. Artem Nazarov assisted with the 2026 course.
+**M.Sc., first year · Spring 2027, scheduled · 30 lecture hours.** The revised syllabus introduces Gaussian Splatting, 3D orientation with Euler angles and quaternions, Lie algebra, and state-space models. Artem Nazarov assisted when I taught the course in spring 2026.
 
 ### Research Methodology for Robotics
 
@@ -33,8 +33,9 @@ I have supervised or co-supervised **27+ M.Sc. and B.Sc. theses**, including 18 
 
 ## Earlier courses
 
-### Innopolis University · 2016–2023
+### Innopolis University · 2016–2026
 
+- **Advanced Robotics** (M.Sc., Spring 2025).
 - **Intelligent Mobile Robotics** (2016–2020 teaching period) and **Mobile Robotics and Autonomous Driving** (B.Sc., autumn 2020).
 - **Control Theory** (2016–2019), **Theoretical Computer Science** (spring 2017), and **System Identification and Simulation** (autumn 2017).
 - **Sensors & Sensing** (spring 2016, 2018–2020 and 2022–2023 teaching periods), **Sensation and Perception** (2018), and **Sensors, Perception and Actuation** (2019–2020 and autumn 2022).
