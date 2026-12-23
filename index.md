@@ -11,7 +11,7 @@ timeline: true
 I study how robots estimate their motion and interpret the world from imperfect measurements. My work connects geometric algebra, sensor fusion, and computer vision.
 {: .lead}
 
-I am Ilya M. Afanasyev, Associate Professor (Docent) at Innopolis University, in the Faculty of Computer Science and Engineering and its Center for Top-Tier Educational Programs in IT & AI. I also work as a Senior R&D Expert and Key Project Engineer on industrial research contracts through Ventra and, since 2023, Coleman Tech.
+I am Ilya M. Afanasyev, Associate Professor (Docent) at Innopolis University, in the Faculty of Computer Science and Engineering and its Center for Top-Tier Educational Programs in Artificial Intelligence. I also work as a Senior R&D Expert and Key Project Engineer on industrial research contracts through Ventra and, since 2023, Coleman Tech.
 
 I trained in automatic control systems at Baltic State Technical University and earned my Ph.D. in optical and optoelectronic instrumentation at the Vavilov State Optical Institute in 2006. Over two decades, my work has taken me from calibrating space instruments to a Marie Curie fellowship in mechatronics at the University of Trento and, in 2015, to teaching robotics at Innopolis.
 

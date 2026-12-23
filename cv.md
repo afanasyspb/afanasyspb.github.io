@@ -20,7 +20,7 @@ My research path began with sensor measurements and calibration for aerospace op
 {: #career}
 
 2025–present
-: **Innopolis University · Associate Professor (Docent), part-time.** Since January 2025, Faculty of Computer Science and Engineering / Center for Top-Tier Educational Programs in IT & AI. I teach robotics and computer vision and supervise graduate research. [Courses and doctoral students](teaching.html)
+: **Innopolis University · Associate Professor (Docent), part-time.** Since January 2025, Faculty of Computer Science and Engineering / Center for Top-Tier Educational Programs in Artificial Intelligence. I teach robotics and computer vision and supervise graduate research. [Courses and doctoral students](teaching.html)
 
 2025–2026
 : **ITMO University / Changchun University of Science and Technology.** Engineer at ITMO’s Institute of Advanced Data Transmission Systems and adjunct instructor on the joint degree program in Changchun, China. I taught optics and physics in the spring semesters.
