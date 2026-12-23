@@ -8,7 +8,7 @@ summary: "Academic and industrial appointments, education, journal and conferenc
 timeline: true
 ---
 
-My career began in optical instrumentation and now spans robotics research, university teaching, and industrial R&D. Several appointments overlap, including part-time teaching roles and external consulting.
+My research path began with sensor measurements and calibration for aerospace optical instrumentation, continued with sensing systems for banking and oilfield services, robotics, human motion capture, and intelligent transportation monitoring, and further expanded into multi-sensor fusion algorithms and geometric algebra. Today, my work also spans wearable device sensors and geometric algebra methods for data compression, acceleration, and optimization. Throughout my career, I have combined academic research and university teaching with industrial R&D and external IT consulting.
 {: .lead}
 
 ## Education
